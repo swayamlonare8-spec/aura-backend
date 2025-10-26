@@ -2,3 +2,4 @@ flask
 flask-cors
 google-cloud-dialogflow
 google-auth
+gunicorn
